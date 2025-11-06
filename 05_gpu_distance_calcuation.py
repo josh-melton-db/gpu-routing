@@ -5,14 +5,14 @@
 # COMMAND ----------
 
 # DBTITLE 1,Set Configs
-NUM_SHIPMENTS = 20_000
+NUM_SHIPMENTS = 10_000
 num_routes = 320  # total trucks available
 MAX_EV = 4000 # max capacity
 MAX_VAN = 8000
 DEPOT_LAT, DEPOT_LON = 39.7685, -86.1580 # start and end point for each route
 
 
-catalog = "default"
+catalog = "josh_melton"
 schema = f"routing"
 shipments_table = f"{catalog}.{schema}.raw_shipments_{NUM_SHIPMENTS}"
 mapping_table = f"{catalog}.{schema}.shipment_ids_map_{NUM_SHIPMENTS}"
@@ -272,6 +272,10 @@ knn_lists = (
 
 knn_lists.write.mode("overwrite").option("mergeSchema", "true").saveAsTable(clustered_table)
 display(spark.table(clustered_table))
+
+# COMMAND ----------
+
+spark.read.table(clustered_table)
 
 # COMMAND ----------
 
