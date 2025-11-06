@@ -12,7 +12,7 @@ MAX_VAN = 8000
 DEPOT_LAT, DEPOT_LON = 39.7685, -86.1580 # start and end point for each route
 
 
-catalog = "josh_melton"
+catalog = "default"
 schema = f"routing"
 shipments_table = f"{catalog}.{schema}.raw_shipments_{NUM_SHIPMENTS}"
 mapping_table = f"{catalog}.{schema}.shipment_ids_map_{NUM_SHIPMENTS}"

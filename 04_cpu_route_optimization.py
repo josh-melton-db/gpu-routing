@@ -19,7 +19,7 @@ DEPOT_LAT, DEPOT_LON = 39.7685, -86.1580 # start and end point for each route
 SOLVER_THINKING_TIME = 10 # scale how long should the solver spend on each route
 
 
-catalog = "josh_melton"
+catalog = "default"
 schema = "routing"
 routing_table = f"{catalog}.{schema}.routing_unified_by_cluster"
 optimized_routes_table = f"{catalog}.{schema}.optimized_routes"

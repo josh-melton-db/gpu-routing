@@ -12,7 +12,7 @@ MAX_VAN = 8000
 DEPOT_LAT, DEPOT_LON = 39.7685, -86.1580 # start and end point for each route
 
 
-catalog = "josh_melton"
+catalog = "default"
 schema = "routing"
 shipments_table = f"{catalog}.{schema}.raw_shipments"
 clustered_table = f"{catalog}.{schema}.shipments_by_route"

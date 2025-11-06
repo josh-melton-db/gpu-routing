@@ -1,5 +1,5 @@
 #!/bin/bash
-export CATALOG="josh_melton"
+export CATALOG="default"
 export SCHEMA="routing"
 export VOLUME="osrm_backend"
 
@@ -13,7 +13,7 @@ sudo apt-get install -y --no-install-recommends \
       libxml2-dev
 
 echo "launching osrm backend server"
-source /Volumes/josh_melton/routing/osrm_backend/osrm_env.sh
+source /Volumes/default/routing/osrm_backend/osrm_env.sh
 rm -rf "$LOCAL_OSRM"
 time cp -R "$VOLUME_BASE" "$LOCAL_OSRM"          # measure copy time
 

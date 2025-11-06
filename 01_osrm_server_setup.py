@@ -19,7 +19,7 @@
 # COMMAND ----------
 
 # DBTITLE 1,Config
-catalog = "josh_melton"
+catalog = "default"
 schema = "routing"
 volume = "osrm_backend"
 
